@@ -14,7 +14,7 @@ A modern, AI-powered digital ledger system built specifically for local shopkeep
 - **PDF Generation:** jsPDF Library
 
 ## 👤 About the Founder
-Hi! I'm **Harshwardhan Singh Lodhi (Karan)**. I am an AI/ML Scholar at **IIT Patna**. My mission is to digitize 100+ local businesses in Chhattisgarh by 2027.
+Hi! I'm **Harshwardhan Singh Lodhi (Karan)**. I am an AI/ML Scholar at **IIT Roorkee**. My mission is to digitize 100+ local businesses in Chhattisgarh by 2027.
 
 ---
 *Built with passion at The AI Hub.*
